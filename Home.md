@@ -10,3 +10,7 @@ My senior capstone is an RGB LED Prom Dress. I will be using adafruit neopixel R
 ([link](https://github.com/LindaKhalaf/SeniorCapstone/wiki/Product-Order-%231))
 
 
+## My Proposal
+
+
+
