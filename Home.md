@@ -1,12 +1,12 @@
 # Welcome to my Senior Capstone wiki!
 
 
-My senior capstone is an RGB LED Prom Dress. The ultimate goal is to make it so my dress goes through the color of the rainbow when I spin.
+My senior capstone is an RGB LED Prom Dress. I will be using adafruit neopixel RGB LEDs for the lighting of the dress. I hope to use fabric glue, hot glue, or simple sewing to place the LEDs on the dress. I also plan on 3D printing a platform for the breadboard and arduino so they can both stay in place. Since the neopixels work on 5 voltage logic, and the 101 arduino only works with 3.3 voltage logic, I plan on using a logic converter to balance this out. The reason I am using the 101 arduino is because of the builtin accelorometer. The ultimate goal is to make it so my dress goes through the color of the rainbow when I spin.
 
 ***
 
 ## Product Order #1 
 
-(link)
+([link](https://github.com/LindaKhalaf/SeniorCapstone/wiki/Product-Order-%231))
 
 
