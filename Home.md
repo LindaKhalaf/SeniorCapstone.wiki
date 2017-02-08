@@ -15,3 +15,21 @@ My senior capstone is an RGB LED Prom Dress. I will be using adafruit neopixel R
 [[also link](https://drive.google.com/file/d/0B006C3TmdL1caEM1a2x1VGloZnc/view?usp=sharing)]
 
 
+***
+
+
+### UPDATE- 02-08-17
+
+Okay so I was able to get my hands on a nice dress that was $196.27 INCLUDING ALTERATIONS!! I got it from: 
+
+Bridal and Special times 
+(626)792-3558
+961 East Colorado Blvd., Pasadena, CA, 91106
+www.bridalst.com
+www.bridalandbridesmaids.com
+
+(insert Photo of dress here)
+
+I also have the schematic of the circuit in progress
+
+(insert photo here)
