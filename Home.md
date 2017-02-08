@@ -34,6 +34,23 @@ www.bridalandbridesmaids.com
 
 (insert Photo of dress here)
 
-I also have the schematic of the circuit in progress
+The schematic of the circuit in progress
 
 (insert photo here)
+
+Aaaaand I have been working with the Mind Makers LED Taste Bud in testing out the Adafruit Neopixels so that i can get a feel for the programming
+
+(insert photo of Taste Bud here)
+
+Mind Makers
+
+PO Box 26443
+
+Los Angeles, CA 90026
+
+michelle@mindmakersproject.org
+
+(443)414-0533
+
+mindmakersproject.org
+
