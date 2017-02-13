@@ -7,7 +7,7 @@ My senior capstone is an RGB LED Prom Dress. I will be using adafruit neopixel R
 
 ## Product Order #1 
 
-([link](https://github.com/LindaKhalaf/SeniorCapstone/wiki/Product-Order-%231))
+
 
 
 ## My Proposal
@@ -36,7 +36,7 @@ www.bridalandbridesmaids.com
 
 The schematic of the circuit is in progress
 
-Aaaaand I have been working with the Mind Makers LED Taste Bud in testing out the Adafruit Neopixels so that i can get a feel for the programming
+Aaaaand I have been working with the Mind Makers LED Taste Bud in testing out the Adafruit Neopixels so that I can get a feel for the programming
 
 (insert photo of Taste Bud here)
 
