@@ -32,11 +32,9 @@ www.bridalst.com
 
 www.bridalandbridesmaids.com
 
-(insert Photo of dress here)
+![](https://drive.google.com/file/d/0B006C3TmdL1caUx3cDVxa1owTFNYVUxBNlFwN1NtcElVR1hz/view?usp=sharing)
 
-The schematic of the circuit in progress
-
-(insert photo here)
+The schematic of the circuit is in progress
 
 Aaaaand I have been working with the Mind Makers LED Taste Bud in testing out the Adafruit Neopixels so that i can get a feel for the programming
 
@@ -54,3 +52,11 @@ michelle@mindmakersproject.org
 
 mindmakersproject.org
 
+
+### UPDATE 2-13-17
+
+Currently I have been working on the basic schematic of the circuit and here it is!
+
+(insert circuit here)
+
+I am now working on the schematic for the circuit on the dress itself.
