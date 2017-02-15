@@ -62,3 +62,7 @@ Currently I have been working on the basic schematic of the circuit and here it 
 [Circuit](https://github.com/LindaKhalaf/SeniorCapstone/blob/master/PDF%20and%20photos/download%20(1).jpg)
 
 I am now working on the schematic for the circuit on the dress itself.
+
+### UPDATE 2-15-17
+
+So the circuit above was wrong... I will be back later with a whole new picture...
