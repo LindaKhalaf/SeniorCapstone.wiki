@@ -52,6 +52,8 @@ michelle@mindmakersproject.org
 
 mindmakersproject.org
 
+[link to their github](https://github.com/MindMakersProject/ArduinoTasteBud)
+
 
 ### UPDATE 2-13-17
 
