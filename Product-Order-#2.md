@@ -1,0 +1,1 @@
+RGB LEDs- https://www.adafruit.com/product/1376; 16.95 for 1 strip; 2 needed; 33.90 for 2 strips; About 38.90 including shipping
