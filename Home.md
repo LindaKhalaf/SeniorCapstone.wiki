@@ -69,3 +69,8 @@ I am now working on the schematic for the circuit on the dress itself.
 ### UPDATE 2-15-17
 
 So the circuit above was wrong... I will be back later with a whole new picture...
+
+
+### UPDATE 2-24-17
+
+I FINALLY GOT THE LEDS!!! buuuuut I realized I need more... Everything is in my Product #2 order.
