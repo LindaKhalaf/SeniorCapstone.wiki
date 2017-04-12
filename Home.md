@@ -74,3 +74,9 @@ So the circuit above was wrong... I will be back later with a whole new picture.
 ### UPDATE 2-24-17
 
 I FINALLY GOT THE LEDS!!! buuuuut I realized I need more... Everything is in my Product #2 order.
+
+### UPDATE 4-15-17
+
+Okay so I have a lot to update on since I haven't updated since February. So here is what I have so far:
+
+Currently The dress is ready to have LEDs put on it, the only thing that I am missing at this point is the actual code to have the LEDs light up when the arduino moves. I have pushed what I have so far. I am almost done and prom is one. Week. Away. Yay!
