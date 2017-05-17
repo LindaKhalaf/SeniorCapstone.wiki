@@ -77,6 +77,14 @@ I FINALLY GOT THE LEDS!!! buuuuut I realized I need more... Everything is in my 
 
 ### UPDATE 4-15-17
 
-Okay so I have a lot to update on since I haven't updated since February. So here is what I have so far:
+Okay, so I have a lot to update on since I haven't updated since February. So here is what I have so far:
 
-Currently The dress is ready to have LEDs put on it, the only thing that I am missing at this point is the actual code to have the LEDs light up when the arduino moves. I have pushed what I have so far. I am almost done and prom is one. Week. Away. Yay!
+Currently, The dress is ready to have LEDs put on it, the only thing that I am missing at this point is the actual code to have the LEDs light up when the Arduino moves. I have pushed what I have so far. I am almost done and prom is one. Week. Away. Yay!
+
+### UPDATE 5-17-17
+
+So prom happened and I ended up an hour late so I got a very lit (pun intended) entrance. Only the purple to darker purple worked and still works. I can not take my dress to school because if I move it from the one position on my bed, it does not work.
+
+Also, the accelerometer works along with LEDs, but only for a minute then everything shuts off.
+
+I have a lot to do before the capstone presentation on the 25th. Wish me luck!
